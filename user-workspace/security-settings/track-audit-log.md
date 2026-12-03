@@ -42,7 +42,7 @@
 
 
 
-### 감사 로그 파일 예시
+### 감사 로그 파일 예시 <a href="#audit-file-example" id="audit-file-example"></a>
 
 감사 로그 파일은 CSV 형식이며, 조회 조건과 활동 기록 두 부분으로 구성됩니다.
 
