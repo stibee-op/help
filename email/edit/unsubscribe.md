@@ -39,21 +39,21 @@ layout:
 
 구독자는 이메일 본문이나 구독 정보 변경 화면의 \[수신거부] 링크를 클릭해 수신거부 화면으로 이동합니다. 수신거부 화면에서 \[수신거부] 버튼을 누르면 바로 처리됩니다.
 
-<figure><img src="../../.gitbook/assets/수신거부1 (1).png" alt=""><figcaption></figcaption></figure>
-
-
+<div><figure><img src="../../.gitbook/assets/수신거부1 (1).png" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/수신거부2 (1).png" alt=""><figcaption></figcaption></figure></div>
 
 
 
 #### 수신 거부 완료 시 표시되는 정보
 
-수신 거부 처리가 완료되면 아래 정보가 화면에 표시됩니다.
+수신거부가 완료되면 화면에 아래 정보가 표시됩니다.
 
+* 수신거부한 주소록 이름
+* 광고성 정보 수신을 거부했다는 문구 (광고성 정보 수신에 동의했던 구독자에게만 표시)
 * 수신거부 처리 일시
-* 수신 거부된 주소록 이름
-* 처리 결과 안내
 
-필요한 경우, \[다시 구독하기]를 눌러 다시 구독 신청을 진행할 수 있습니다.
+구독자는 \[다시 구독하기]를 눌러 구독을 다시 신청할 수 있습니다.
+
+<figure><img src="../../.gitbook/assets/수신거부3.png" alt=""><figcaption></figcaption></figure>
 
 
 
