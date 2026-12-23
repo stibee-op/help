@@ -53,6 +53,19 @@ layout:
 
 
 
+## 워크스페이스 전환하기 <a href="#h_01gt1ey5v6dzsz8hzn3arnvz2v" id="h_01gt1ey5v6dzsz8hzn3arnvz2v"></a>
+
+워크스페이스를 여러 개 사용하는 경우 다른 워크스페이스로 전환할 수 있습니다.
+
+1. 화면 오른쪽 위 \[워크스페이스 이름 → 워크스페이스 전환]을 클릭합니다.
+2. 전환하고 싶은 워크스페이스의 이름을 클릭합니다.
+
+{% content-ref url="create.md" %}
+[create.md](create.md)
+{% endcontent-ref %}
+
+
+
 ## 워크스페이스 생성 및 관리 시 유의점
 
 스티비 요금제는 계정 단위가 아니라 워크스페이스 단위로 관리됩니다.
