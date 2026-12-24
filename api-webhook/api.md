@@ -20,7 +20,7 @@ API에 대한 요청 및 응답 방법은 [스티비 API 문서](https://develop
 * 이메일 API: 이메일을 생성하거나 콘텐츠를 수정하고 발송할 수 있으며, 발송한 이메일의 통계를 조회할 수 있습니다.
 * 주소록 API: 주소록을 생성하거나 정보를 수정할 수 있고 주소록에 구독자를 추가하거나 정보를 수정할 수 있습니다. 주소록에 구독자를 나눠서 관리할 수 있는 \[[그룹](../list/classify-subscribers/how-to-use-groups.md)]을 만들거나 수정할 수 있고 주소록에 발신자 이메일 주소를 추가하거나 삭제할 수 있습니다. 구독자를 한 번에 최대 1,000명까지 그룹에 할당하거나 해제할 수도 있습니다.
 
-<table><thead><tr><th width="208.5531005859375">API</th><th>스탠다드</th><th>프로</th><th>엔터프라이즈</th></tr></thead><tbody><tr><td>워크스페이스</td><td>✅</td><td>✅</td><td>✅</td></tr><tr><td>구독자</td><td>✅</td><td>✅</td><td>✅</td></tr><tr><td>구독자(그룹 할당, 해제 포함)</td><td>✅</td><td>✅</td><td>✅</td></tr><tr><td>이메일, 그룹(생성, 조회, 수정, 삭제)</td><td>-</td><td>✅</td><td>✅</td></tr><tr><td>주소록, 발신자 주소</td><td>-</td><td>-</td><td>✅</td></tr></tbody></table>
+<table><thead><tr><th width="208.5531005859375">API</th><th>스탠다드</th><th>프로</th><th>엔터프라이즈</th></tr></thead><tbody><tr><td>워크스페이스</td><td>✅</td><td>✅</td><td>✅</td></tr><tr><td>구독자(그룹 할당, 해제 포함)</td><td>✅</td><td>✅</td><td>✅</td></tr><tr><td>이메일, 그룹(생성, 조회, 수정, 삭제)</td><td>-</td><td>✅</td><td>✅</td></tr><tr><td>주소록, 발신자 주소</td><td>-</td><td>-</td><td>✅</td></tr></tbody></table>
 
 
 
