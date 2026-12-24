@@ -34,7 +34,7 @@ layout:
 ## 구독자 통계 내보내기 <a href="#h_01h9t1mqztmtzk1hqqh9fsg5e3" id="h_01h9t1mqztmtzk1hqqh9fsg5e3"></a>
 
 {% hint style="info" %}
-통계 조회 기간은 최대 1년입니다. 1년을 초과한 통계가 필요하다면 [기간별 통계](https://help.stibee.com/periodic-statistics/overview) 기능을 활용해 주세요.
+최대 24개월까지의 통계 데이터를 제공합니다.
 {% endhint %}
 
 1. 통계를 내보내고 싶은 \[주소록]을 클릭합니다.
